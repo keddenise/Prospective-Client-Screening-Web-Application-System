@@ -1,0 +1,7 @@
+HOW TO UNINSTALL?
+
+Simply delete the following folders from this filepaths: 
+
+C:\Users\YourUsername\AppData\Local\Apps\2.0
+
+C:\Users\YourUsername\AppData\Roaming\PCSS
